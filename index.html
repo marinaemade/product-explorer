@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+</head>
+<div class="modal fade" id="productModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalTitle"></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      
+      <div class="modal-body" id="modalBody">
+      </div>
+
+    </div>
+  </div>
+</div>
+<body>
+    <main>
+        <h1 class="text-center fw-bold my-3">Product Explorer</h1>
+        <div class="text-center">
+            <input type="text" placeholder="Search Product..." class="p-2 ">
+            <button type="button" class="p-2 px-3 m-2 search">Search</button>
+        </div>
+        <div class="products container-fluid my-3">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+                <!-- <div class="col">
+                    <div class="card h-100">
+                        <img src="" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title"></h5>
+                            <p class="card-text">
+                                
+                            </p>
+                            <button class="btn border-black">View Details</button> 
+                        </div>
+                    </div>
+                </div> -->
+
+            </div>
+        </div>
+        <div class="text-center">
+            <button type="button" class="p-2 px-3 m-2 prevBtn" >Previous</button>
+            <button type="button" class="p-2 px-4 nextBtn">Next</button>
+        </div>
+    </main>
+    <script src="bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
